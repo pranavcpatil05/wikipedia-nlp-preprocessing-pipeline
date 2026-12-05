@@ -120,7 +120,6 @@ pip install -r requirements.txt
 2. Open `Notebooks/02_text_cleaning.ipynb` and run all cells $\rightarrow$ generates `Data/cleaned_dataset.csv`
 3. Open `Notebooks/03_nlp_preprocessing.ipynb` and run all cells $\rightarrow$ generates `Data/nlp_processed_dataset.csv`
 4. Open `Notebooks/04_tfidf_and_analysis.ipynb` and run all cells $\rightarrow$ generates `Data/final_dataset.csv`
-```
 ---
 
 ## 7. Project Write-Up (Executive & LinkedIn Summary)
