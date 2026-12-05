@@ -111,6 +111,7 @@ source venv/bin/activate
 
 # 3. Install dependencies
 pip install -r requirements.txt
+```
 
 ### Running the Pipeline
 *(Note: CSV datasets inside `Data/` are excluded from Git tracking via `.gitignore` to keep the repository lightweight. Running the notebooks sequentially regenerates every intermediate and final CSV file automatically.)*
