@@ -122,7 +122,7 @@ pip install -r requirements.txt
 4. Open `Notebooks/04_tfidf_and_analysis.ipynb` and run all cells $\rightarrow$ generates `Data/final_dataset.csv`
 ---
 
-## 7. Project Write-Up (Executive & LinkedIn Summary)
+## 7. Project Write-Up (Summary)
 
 Web data is messy—HTML tags, citations, punctuation, and filler words can overwhelm NLP models before training even begins. To tackle this, I built a modular 4-stage NLP preprocessing pipeline in Python that scrapes 60 Wikipedia articles across four domains (AI, Space, Climate, and Ancient Civilisations) and transforms them into leak-free TF-IDF feature matrices.
 
